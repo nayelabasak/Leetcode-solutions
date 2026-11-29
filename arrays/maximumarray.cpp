@@ -1,23 +1,24 @@
 class Solution {
 public:
-    int maxSubArray(vector<int>& nums) {
-        int maxsum = INT_MIN;
-    int n = nums.size();
-   
-    for ( int st = 0; st< n; st++)
-     {
-         int currSum = 0;
-    for (int end = st; end < n; end++)
+    int maxSubArray(vector<int>& nums)
     {
-        currSum += nums[end];        // just add the new candy
-        maxsum = max(currSum, maxsum);
-    }
+        int currSum = 0, max_Sum = INT_MIN;
 
-    }
-      return maxsum;
 
-     
-        
+        for (int val : nums)
+        {
+            currSum += val;
+            max_Sum = max(currSum , max_Sum);
+
+
+
+            if (currSum < 0)
+            {
+                currSum = 0;
+            }
+        }
+
+        return max_Sum;
     }
-     
 };
+   
