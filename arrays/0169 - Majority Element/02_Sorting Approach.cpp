@@ -1,0 +1,35 @@
+class Solution {
+public:
+    int majorityElement(vector<int>& nums) 
+    {
+      int n  = nums.size();
+
+      //sort
+      sort(nums.begin() , nums.end());
+
+      //Frequency Count
+
+      int freq = 1, ans = nums[0];
+        for (int i = 1; i < n; i++)
+        {
+            if (nums[i] == nums [i-1])
+            {
+                freq++;
+            }
+            else 
+            {
+                if (freq > n/2)
+                {
+                    return ans;
+                }
+                
+                freq = 1;
+                ans = nums[i];
+
+            }
+        }
+
+        return ans;
+
+    }
+};
