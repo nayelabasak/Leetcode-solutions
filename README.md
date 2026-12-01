@@ -1,5 +1,5 @@
 # Leetcode-solutions
-Tracking my DSA practice as I work towards building a strong CS profile and a strong CV too.
+Tracking my DSA practice as I work towards building a strong CS profile.
 |#|Problem | Topic | Difficulty | Link |
 |-|--------|-------|------------|------|
 |1|Single Number| Bit Manupulation/XOR | Easy|[solution](arrays/singlenumber.cpp)|
