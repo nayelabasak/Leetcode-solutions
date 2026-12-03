@@ -4,7 +4,7 @@ public:
     {
        int n = nums.size(); 
        int st = 0, end = n - 1; 
-       int mid = 0;  
+       int mid = 0; 
        while (st <= end)
        {
          mid = st + (end - st)/2; //In order to avoid integer overflow
