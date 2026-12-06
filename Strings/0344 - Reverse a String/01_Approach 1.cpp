@@ -7,9 +7,7 @@ public:
 
         while (st < end)
         {
-            swap(s[st] , s[end]);
-            end--;
-            st++;
+            swap(s[st++] , s[end--]);
         }
     }
 };
